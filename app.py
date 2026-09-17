@@ -40,7 +40,7 @@ if prompt := st.chat_input("Type your message here..."):
         with st.spinner("Thinking..."):
             try:
                 response = client.chat.completions.create(
-                    model="llama-3.1-8b-instant",  # Free model
+                    model="openai/gpt-oss-120b",  # Free model
                     messages=[
                         {"role": "system", "content": "You are a helpful assistant."},
                         *st.session_state.messages
